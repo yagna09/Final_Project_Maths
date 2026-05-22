@@ -1,0 +1,11 @@
+Employee_ID,Department,Age,Salary,Projects_Completed,Working_Hours,Performance_Score,Promotion_Status
+1001,IT,29,55000,12,9,88,Yes
+1002,HR,35,42000,5,8,67,No
+1003,Finance,41,76000,15,10,91,Yes
+1004,Sales,30,48000,7,9,72,No
+1005,Marketing,27,39000,4,7,60,No
+1006,Operations,45,98000,18,11,95,Yes
+1007,IT,32,61000,10,8,79,No
+1008,Finance,38,82000,14,9,86,Yes
+1009,Sales,26,45000,6,7,65,No
+1010,HR,50,70000,11,10,84,Yes
